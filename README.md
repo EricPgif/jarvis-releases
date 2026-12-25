@@ -4,7 +4,7 @@ Asistente de voz para Windows.
 
 ## Instalar
 
-1. Descarga **JARVIS-v11.0.0-Windows.zip** (aquí abajo).
+1. Descarga **JARVIS-v11.1.0-Windows.zip** (aquí abajo).
 2. Clic derecho en el ZIP → Propiedades → marca **Desbloquear** si sale.
 3. Clic derecho → **Extraer todo**.
 4. Doble clic en **INSTALAR JARVIS.bat**. Instala todo solo (también Python). Tarda unos minutos.
