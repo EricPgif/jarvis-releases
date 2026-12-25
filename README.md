@@ -1,33 +1,15 @@
-# J.A.R.V.I.S. Pro Max — descargas
+# J.A.R.V.I.S — descargas
 
-Asistente de voz para Windows con interfaz estilo Iron Man.
+Asistente de voz para Windows.
 
 ## Instalar
 
-1. Ve a **[Releases](../../releases)** y descarga `JARVIS-vX.X-Windows.zip`.
-2. **Clic derecho en el ZIP → Propiedades → marca «Desbloquear»** → Aceptar.
+1. Descarga **JARVIS-v11.0.0-Windows.zip** (aquí abajo).
+2. Clic derecho en el ZIP → Propiedades → marca **Desbloquear** si sale.
 3. Clic derecho → **Extraer todo**.
-4. Doble clic en **`JARVIS.exe`**.
+4. Doble clic en **INSTALAR JARVIS.bat**. Instala todo solo (también Python). Tarda unos minutos.
+5. Dentro: **Ajustes → Claves**, pega una clave gratis de **Groq** o **Gemini** y pulsa Probar (cómo sacarla: en el archivo CLAVES GRATIS).
 
-No hace falta instalar Python ni nada más: va todo dentro. La primera vez
-se crea solo el acceso directo del Escritorio.
+Si Windows avisa con la pantalla azul de SmartScreen: Más información → Ejecutar de todas formas.
 
-> Si Windows enseña el aviso azul de SmartScreen:
-> **Más información → Ejecutar de todas formas**. Es lo normal en un
-> programa sin firma digital de pago.
-
-## Antes de usarlo
-
-JARVIS necesita una clave de IA para pensar. Se pega en
-**Configuración → Conector de la IA**, dentro del propio programa.
-
-## Requisitos
-
-- Windows 10 u 11
-- Microsoft Edge (viene con Windows)
-- Micrófono, si lo quieres por voz
-- Conexión a internet
-
----
-
-Este repositorio contiene **solo las descargas**. El código es privado.
+La última versión está en **[Releases](../../releases/latest)**. Este repositorio contiene solo las descargas.
